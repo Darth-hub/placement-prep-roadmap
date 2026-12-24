@@ -2,16 +2,7 @@
 
 Placement processes vary by employer. Check each job description, campus eligibility rule, interview format and allowed tools. Prepare for DSA-heavy rounds **and** practical implementations.
 
-## Online assessments (OA)
-
-- [ ] Standard input/output, fast but readable code, complexity against input bounds.
-- [ ] Mixed-topic timed practice with unseen problems rather than topic labels.
-- [ ] Edge cases, integer overflow, indexing and input validation.
-- [ ] Practice debugging compilation/runtime/wrong-answer errors without external help.
-- [ ] If required by the target: numerical aptitude (percentages, ratios, time/work, probability), logical reasoning, verbal comprehension and basic CS MCQs.
-- [ ] Review all mistakes after each mock; record patterns and retry.
-
-Suggested mock: 60–90 minutes, 2–3 problems of mixed difficulty; adjust to the actual company's format. Allocate time, read all constraints, secure a correct baseline when feasible, test and optimise.
+## Use Hiregram for practicing mock interviews.
 
 ## Technical rounds
 
